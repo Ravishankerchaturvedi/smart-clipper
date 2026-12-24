@@ -7,8 +7,6 @@
 
 **Cut long or wide video into short-form 9:16, 1:1 and 16:9 clips with optional subject-aware reframing, clip stitching and voiceover muxing, using ffmpeg and no API keys.**
 
-Part #12 of the Influence Engine parts series (Make step).
-
 ## Problem
 
 Turning a long recording into publishable short clips usually means opening an
