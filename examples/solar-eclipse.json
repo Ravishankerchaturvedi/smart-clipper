@@ -1,0 +1,8 @@
+{
+  "source": "../samples/solar-eclipse-sample.mp4",
+  "aspect": "16:9",
+  "size": 360,
+  "moments": [
+    {"label": "totality wide", "start": 0.0, "end": 3.5}
+  ]
+}

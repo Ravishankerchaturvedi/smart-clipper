@@ -1,0 +1,17 @@
+{
+  "source": "../samples/carbon-dioxide-sample.mp4",
+  "aspect": "1:1",
+  "size": 360,
+  "moments": [
+    {"label": "globe view", "start": 0.5, "end": 3.5}
+  ],
+  "track": [
+    {"t": 0.0, "cx": 0.516, "cy": 0.519, "found": true},
+    {"t": 0.5, "cx": 0.514, "cy": 0.516, "found": true},
+    {"t": 1.0, "cx": 0.511, "cy": 0.515, "found": true},
+    {"t": 1.5, "cx": 0.509, "cy": 0.514, "found": true},
+    {"t": 2.0, "cx": 0.507, "cy": 0.509, "found": true},
+    {"t": 2.5, "cx": 0.506, "cy": 0.505, "found": true},
+    {"t": 3.0, "cx": 0.504, "cy": 0.498, "found": true}
+  ]
+}

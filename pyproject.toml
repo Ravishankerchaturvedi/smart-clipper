@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-clipper"
+version = "0.1.0"
+description = "Clip long videos into short-form moments with subject-aware 9:16, 1:1 and 16:9 reframing, clip stitching and voiceover muxing using ffmpeg alone."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Shanker Chaturvedi" }]
+keywords = [
+  "smart-clipper",
+  "influence-engine",
+  "video-editing",
+  "short-form-video",
+  "auto-reframe",
+  "vertical-video",
+  "ffmpeg",
+  "video-cli",
+  "content-repurposing",
+  "clip-generation",
+  "video-stitching",
+  "voiceover-mux",
+  "ai-agents",
+  "hermes-skill",
+  "python",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Multimedia :: Video :: Non-Linear Editor",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Ravishankerchaturvedi/smart-clipper"
+Issues = "https://github.com/Ravishankerchaturvedi/smart-clipper/issues"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+smart-clipper = "smart_clipper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["smart_clipper*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

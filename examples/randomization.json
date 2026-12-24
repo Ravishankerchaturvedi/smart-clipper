@@ -1,0 +1,19 @@
+{
+  "source": "../samples/randomization-sample.mp4",
+  "aspect": "9:16",
+  "size": 360,
+  "moments": [
+    {"label": "consent and randomisation", "start": 0.0, "end": 2.0},
+    {"label": "trial arms", "start": 2.0, "end": 4.0}
+  ],
+  "track": [
+    {"t": 0.0, "cx": 0.498, "cy": 0.505, "found": true},
+    {"t": 0.5, "cx": 0.498, "cy": 0.505, "found": true},
+    {"t": 1.0, "cx": 0.498, "cy": 0.505, "found": true},
+    {"t": 1.5, "cx": 0.503, "cy": 0.547, "found": true},
+    {"t": 2.0, "cx": 0.463, "cy": 0.474, "found": true},
+    {"t": 2.5, "cx": 0.498, "cy": 0.448, "found": true},
+    {"t": 3.0, "cx": 0.505, "cy": 0.454, "found": true},
+    {"t": 3.5, "cx": 0.505, "cy": 0.454, "found": true}
+  ]
+}
